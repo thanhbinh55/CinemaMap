@@ -56,7 +56,7 @@ Callback frame đánh dấu dữ liệu mới và yêu cầu render. `RENDERMODE
 
 Sinh viên tự quay quá trình thao tác ứng dụng. Hậu kỳ bổ sung chú thích và con trỏ; lời đọc tiếng Việt được sinh từ nội dung sinh viên đã duyệt, bằng giọng nam `vi-VN-NamMinhNeural`. Lời đọc được căn theo 66 câu/nhóm câu. Khi ghép vào bản 4K, luồng hình được sao chép trực tiếp; hash luồng video trước/sau trùng nhau. Phụ thuộc tạo giọng đọc phục vụ hậu kỳ, không được đưa vào ứng dụng.
 
-Bản được liên kết trực tiếp tại README hiện là video 1080p có lời đọc, thời lượng 4:49. Nguồn quay 720 × 1600; bản xuất 4K không được coi là quay 4K nguyên bản. [Thông số và kiểm tra video minh họa](evidence/2026-11-28-submission/video.json).
+Bản nộp demo được liên kết trực tiếp tại README là [video 4K có lời đọc](https://drive.google.com/file/d/1W3nCdbZNOzPNqFiYCrLUwdaDbWyzqGW8/view?usp=sharing), độ phân giải 3840 × 2160, 60 fps, thời lượng 4:49. Nguồn quay 720 × 1600; bản xuất 4K không được coi là quay 4K nguyên bản. [Thông số và kiểm tra video minh họa](evidence/2026-11-28-submission/video.json).
 
 ## Tham khảo API
 

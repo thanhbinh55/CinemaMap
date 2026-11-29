@@ -1,0 +1,50 @@
+Scope
+2026-11-29; emulator-5554 / Android API 37. App runtime logic unchanged.
+An initial attempt before waking/unlocking the emulator timed out waiting for the scene.
+The runs below were performed after waking and dismissing the emulator keyguard.
+Only step labels were added for the baseline. The full suite additionally used one temporary
+CinemaAB log line in compare(); this line was removed from the final source.
+
+A/B baseline, step-labelled assertions
+vn.edu.midterm.cinemamap.CinemaPreviewUpgradeTest:.
+
+Time: 10.05
+
+OK (1 test)
+
+Upgrade group baseline
+vn.edu.midterm.cinemamap.CinemaPreviewUpgradeTest:....
+
+Time: 49.02
+
+OK (4 tests)
+
+Full device suite with diagnostic logging
+vn.edu.midterm.cinemamap.BookingSheetTest:....
+vn.edu.midterm.cinemamap.CinemaPreviewTest:.....
+vn.edu.midterm.cinemamap.CinemaPreviewUpgradeTest:....
+vn.edu.midterm.cinemamap.CinemaTrailerTest:..
+vn.edu.midterm.cinemamap.ExampleInstrumentedTest:.
+vn.edu.midterm.cinemamap.MapInteractionTest:...
+vn.edu.midterm.cinemamap.MapNavigationTest:..
+
+Time: 217.713
+
+OK (21 tests)
+
+A/B diagnostic trace from the full suite
+--------- beginning of main
+11-29 18:21:36.382  5161  5161 D CinemaAB: slot=0 replace=false camera=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT) pins=SeatComparison(a=null, b=null)
+11-29 18:21:46.573  5161  5161 D CinemaAB: slot=0 replace=false camera=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT) pins=SeatComparison(a=null, b=null)
+11-29 18:21:48.918  5161  5161 D CinemaAB: slot=1 replace=false camera=SeatCameraState(seatId=L04, yaw=0.0, pitch=0.0, side=RIGHT) pins=SeatComparison(a=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT), b=null)
+11-29 18:21:50.379  5161  5161 D CinemaAB: slot=0 replace=false camera=SeatCameraState(seatId=L04, yaw=0.0, pitch=0.0, side=RIGHT) pins=SeatComparison(a=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT), b=SeatCameraState(seatId=L04, yaw=0.0, pitch=0.0, side=RIGHT))
+11-29 18:21:51.450  5161  5161 D CinemaAB: slot=1 replace=false camera=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT) pins=SeatComparison(a=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT), b=SeatCameraState(seatId=L04, yaw=0.0, pitch=0.0, side=RIGHT))
+11-29 18:21:53.846  5161  5161 D CinemaAB: slot=0 replace=false camera=SeatCameraState(seatId=L04, yaw=0.0, pitch=0.0, side=RIGHT) pins=SeatComparison(a=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT), b=SeatCameraState(seatId=L04, yaw=0.0, pitch=0.0, side=RIGHT))
+11-29 18:21:55.545  5161  5161 D CinemaAB: slot=1 replace=true camera=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT) pins=SeatComparison(a=SeatCameraState(seatId=F09, yaw=0.0, pitch=0.0, side=LEFT), b=SeatCameraState(seatId=L04, yaw=0.0, pitch=0.0, side=RIGHT))
+
+Final build, diagnostic log removed, A pin label assertions added
+vn.edu.midterm.cinemamap.CinemaPreviewUpgradeTest:.
+
+Time: 28.696
+
+OK (1 test)

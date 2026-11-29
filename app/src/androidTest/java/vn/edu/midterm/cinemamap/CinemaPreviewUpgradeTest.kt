@@ -66,18 +66,20 @@ class CinemaPreviewUpgradeTest {
             onView(withId(R.id.preview_side_right)).perform(click())
             onView(withId(R.id.preview_compare_b)).perform(click())
             onView(withId(R.id.toggle_trailer)).check(matches(withText(R.string.trailer_play)))
+            onView(withId(R.id.preview_compare_a)).check(matches(withText("A · F09")))
             onView(withId(R.id.preview_compare_a)).perform(click())
-            assertCamera(scenario, SeatCameraState("F09"))
+            assertCamera(scenario, SeatCameraState("F09"), "Return to A before recreation")
             onView(withId(R.id.preview_compare_b)).perform(click())
-            assertCamera(scenario, SeatCameraState("L04", side = SeatEye.RIGHT))
+            assertCamera(scenario, SeatCameraState("L04", side = SeatEye.RIGHT), "Return to B before recreation")
             scenario.recreate()
             waitForScene(scenario)
-            assertCamera(scenario, SeatCameraState("L04", side = SeatEye.RIGHT))
+            assertCamera(scenario, SeatCameraState("L04", side = SeatEye.RIGHT), "Restore B after recreation")
             onView(withId(R.id.preview_side_right)).check(matches(isChecked()))
             onView(withId(R.id.preview_compare_b)).check(matches(isChecked()))
             onView(withId(R.id.toggle_trailer)).check(matches(withText(R.string.trailer_play)))
+            onView(withId(R.id.preview_compare_a)).check(matches(withText("A · F09")))
             onView(withId(R.id.preview_compare_a)).perform(click())
-            assertCamera(scenario, SeatCameraState("F09"))
+            assertCamera(scenario, SeatCameraState("F09"), "Return to A after recreation")
             onView(withId(R.id.preview_compare_b)).perform(longClick())
             onView(withId(R.id.preview_compare_b)).check(matches(withText("B · F09")))
             screenshot("3d-upgrade-comparison.png")
@@ -186,8 +188,8 @@ class CinemaPreviewUpgradeTest {
         }
     }
 
-    private fun assertCamera(scenario: ActivityScenario<CinemaPreviewActivity>, expected: SeatCameraState) {
-        scenario.onActivity { assertEquals(expected, it.findViewById<CinemaSceneView>(R.id.preview_scene).cameraState) }
+    private fun assertCamera(scenario: ActivityScenario<CinemaPreviewActivity>, expected: SeatCameraState, step: String = "Camera") {
+        scenario.onActivity { assertEquals(step, expected, it.findViewById<CinemaSceneView>(R.id.preview_scene).cameraState) }
     }
 
     private fun waitForScene(scenario: ActivityScenario<CinemaPreviewActivity>) {

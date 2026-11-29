@@ -15,16 +15,18 @@
       "video_bitstream_unchanged": true
     }
   ],
-  "drive_video_url": "https://drive.google.com/file/d/1piFknaiIjQugRZJtInKxAXeU10-ymsua/view?usp=drivesdk",
+  "drive_video_url": "https://drive.google.com/file/d/1W3nCdbZNOzPNqFiYCrLUwdaDbWyzqGW8/view?usp=sharing",
   "drive_folder_url": "https://drive.google.com/drive/folders/1eWUSIrnI01RcwsKR_1XceOQVAFMKFwfS",
-  "drive_file_name": "CinemaMap-demo-1080p-giong-nam.mp4",
-  "drive_file_size_bytes": 33420512,
+  "drive_file_name": "[Mobile - 24120269-Ngô Viết Thanh Bình] CinemaMap-demo.mp4",
+  "drive_file_size_bytes": 171426895,
   "drive_access_observed": {
     "type": "anyone",
     "role": "commenter"
   },
   "linked_video_resolution": [
-    1920,
-    1080
-  ]
+    3840,
+    2160
+  ],
+  "drive_metadata_checked_on": "2026-11-29",
+  "linked_video_resolution_basis": "Local 4K export verified with ffprobe; linked file supplied by the student has the same byte size. Drive connector did not return videoMediaMetadata."
 }

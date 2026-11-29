@@ -42,7 +42,7 @@ Video do sinh viên tự quay thao tác trên ứng dụng; hậu kỳ cắt th�
 | 3:23 | Phần mở rộng 3D: đổi ghế, ghế đôi, A/B, phim và cấu hình |
 | 4:35 | Quay về sơ đồ và giữ danh sách/tạm tính |
 
-Nguồn quay dọc có độ phân giải 720 × 1600 và tốc độ khung hình thay đổi. Bản dựng 4K là bản phóng từ nguồn này; độ phân giải xuất không được diễn giải thành độ chi tiết quay gốc hoặc số FPS của ứng dụng. Đoạn quay ngang đã được trình quay thu nhỏ trong khung dọc, vì vậy có giới hạn chi tiết. Bản liên kết trực tiếp trong README hiện là bản 1080p có lời đọc, cùng nội dung và thời lượng.
+Nguồn quay dọc có độ phân giải 720 × 1600 và tốc độ khung hình thay đổi. Bản dựng 4K là bản phóng từ nguồn này; độ phân giải xuất không được diễn giải thành độ chi tiết quay gốc hoặc số FPS của ứng dụng. Đoạn quay ngang đã được trình quay thu nhỏ trong khung dọc, vì vậy có giới hạn chi tiết. Bản nộp demo được liên kết trực tiếp trong README là [video 4K có lời đọc](https://drive.google.com/file/d/1W3nCdbZNOzPNqFiYCrLUwdaDbWyzqGW8/view?usp=sharing), độ phân giải 3840 × 2160, thời lượng 4:49.
 
 ## Hồ sơ và phạm vi còn giới hạn
 

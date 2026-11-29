@@ -3,10 +3,10 @@
 Bài giữa kỳ cá nhân học phần **Phát triển phần mềm cho thiết bị di động**, đề tài 2: sơ đồ phòng chiếu rạp phim. Ứng dụng được xây dựng bằng Kotlin và Android Views/XML. Toàn bộ sơ đồ ghế 2D được vẽ trên một `Custom View/Canvas`; dữ liệu sử dụng là dữ liệu giả lập cục bộ.
 
 - [Mã nguồn GitHub](https://github.com/thanhbinh55/CinemaMap).
-- [Video minh họa có lời đọc tiếng Việt — 4 phút 49 giây](https://drive.google.com/file/d/1piFknaiIjQugRZJtInKxAXeU10-ymsua/view?usp=drivesdk).
+- [Video minh họa 4K có lời đọc tiếng Việt — 4 phút 49 giây](https://drive.google.com/file/d/1W3nCdbZNOzPNqFiYCrLUwdaDbWyzqGW8/view?usp=sharing).
 - [Thư mục video được chia sẻ](https://drive.google.com/drive/folders/1eWUSIrnI01RcwsKR_1XceOQVAFMKFwfS).
 
-Video liên kết trực tiếp hiện là bản 1080p. Nội dung được ghi từ thao tác trên ứng dụng; con trỏ, chú thích và lời đọc được bổ sung trong quá trình biên tập.
+Video nộp demo là bản xuất 4K (3840 × 2160), dài 4 phút 49 giây. Nội dung được ghi từ thao tác trên ứng dụng; con trỏ, chú thích và lời đọc được bổ sung trong quá trình biên tập. Nguồn quay 720 × 1600 được phóng lên khi xuất, không phải video quay 4K nguyên bản.
 
 ## Giao diện ứng dụng
 
@@ -158,7 +158,7 @@ adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
 adb shell am instrument -w vn.edu.midterm.cinemamap.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
-Kết quả, môi trường và phạm vi kiểm chứng được trình bày tại [báo cáo kiểm chứng](docs/09-kiem-chung.md). Unit test đạt 20/20; lint có 0 lỗi và 14 mục cảnh báo. Lượt kiểm tra thiết bị mới nhất đạt 20/21, còn lỗi ở ca A/B của phần mở rộng 3D. Mẫu pan trên emulator có độ trễ cao, nên chưa kết luận đạt tiêu chí phản hồi mượt trong môi trường này.
+Kết quả, môi trường và phạm vi kiểm chứng được trình bày tại [báo cáo kiểm chứng](docs/09-kiem-chung.md). Unit test đạt 20/20; lint có 0 lỗi và 14 mục cảnh báo. Lượt kiểm tra thiết bị ngày 29/11/2026 đạt 21/21; lỗi A/B ở lượt ngày 28/11 chưa tái hiện lại, chưa xác định nguyên nhân. Mẫu pan trên emulator có độ trễ cao; sinh viên phản hồi chạy khá mượt trên Samsung nhưng chưa có số đo trên điện thoại thật.
 
 ## Phần mở rộng 3D và tài nguyên
 
